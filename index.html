@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cash Flow Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        <i class="fa-solid fa-wallet"></i>
+        Cash Flow Tracker
+    </h1>
+
+    <div class="salary-box">
+
+        <input
+            type="number"
+            id="salary"
+            placeholder="Enter Salary">
+
+        <button
+            id="updateSalaryBtn"
+            type="button">
+
+            <i class="fa-solid fa-pen"></i>
+            Update Salary
+
+        </button>
+
+    </div>
+
+    <form id="expenseForm">
+
+        <input
+            type="text"
+            id="expenseName"
+            placeholder="Expense Name">
+
+        <input
+            type="number"
+            id="expenseAmount"
+            placeholder="Expense Amount">
+
+        <button type="submit">
+
+            <i class="fa-solid fa-plus"></i>
+            Add Expense
+
+        </button>
+
+    </form>
+
+    <p id="error"></p>
+
+    <div class="stats">
+
+        <div class="card">
+
+            <h3>Total Salary</h3>
+
+            <p>
+                ₹<span id="salaryDisplay">0</span>
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Total Expenses</h3>
+
+            <p>
+                ₹<span id="expenseDisplay">0</span>
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Balance</h3>
+
+            <p>
+                ₹<span id="balanceDisplay">0</span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <h2>Expense History</h2>
+    <input
+    type="text"
+    id="searchExpense"
+    placeholder="🔍 Search Expense..."
+>
+
+    <ul id="expenseList"></ul>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
